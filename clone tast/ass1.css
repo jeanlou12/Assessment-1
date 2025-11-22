@@ -1,0 +1,539 @@
+/* background an text color */
+:root {
+    --bg-dark: #208cbe;
+    /* background color*/
+    --text-light: #f0f0f0;
+    --accent-neon: #ffffff;
+
+}
+
+
+/* header design and the color layout  */
+.header-centered {
+    text-align: center;
+    background-color: #d48a95;
+    padding: 15px 0;
+}
+
+/*  LOGO  */
+.logo-img {
+    width: 140px;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px auto;
+}
+
+/* design bar */
+.center-nav a {
+    color: rgb(255, 255, 255) !important;
+    text-decoration: none;
+    font-size: 1.1rem;
+    margin: 0 15px;
+    font-weight: 500;
+}
+
+/*  Text  */
+.center-nav a:hover {
+    text-decoration: underline;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace, sans-serif, system-ui;
+}
+
+body {
+    background: #208cbe;
+    color: rgb(0, 0, 0);
+    line-height: 1.6;
+    padding: 20px 0;
+}
+
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding-bottom: 50px;
+    background: #0fa26f;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space;
+    align-items: center;
+    padding: 25px 30px;
+    border-bottom: var(--border-accent);
+}
+
+
+.header ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    text-transform: uppercase;
+}
+
+.header ul li a {
+    text-decoration: none;
+    color: var(--accent-neon);
+    font-size: 16px;
+    font-weight: 700;
+}
+
+
+.main-article-header {
+    padding: 1px;
+}
+
+
+
+.subtitle {
+    font-size: 1.8rem;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+/* Intro paragraph  */
+.intro-content {
+    max-width: 90%;
+    margin: 0 auto 40px auto;
+    padding: 0 30px;
+    font-size: 1.1rem;
+    color: #ffffff;
+
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-bottom: 60px;
+    padding: 0 30px;
+}
+
+.article-section h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: var(--accent-neon);
+    border-left: 5px solid;
+    padding-left: 10px;
+    line-height: 1;
+}
+
+.article-section p {
+    margin-bottom: 25px;
+    color: #fafafa;
+
+}
+
+/* new album layout*/
+.albums-section {
+    display: grid;
+    grid-template-columns: 1.618fr 1fr;
+    border: 2px solid;
+    margin: 60px 30px;
+    overflow: hidden;
+
+}
+
+.featured-album {
+    border-right: 2px solid var(--accent-neon);
+    overflow: hidden;
+}
+
+.featured-album img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    filter: brightness(0.7);
+
+}
+
+.album-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.album-item {
+    border-bottom: 1px solid;
+    border-right: 1px solid;
+    overflow: hidden;
+}
+
+.album-item img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    filter: brightness(0.8);
+
+}
+
+
+.author-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 30px;
+    border-radius: 5px;
+    margin: 0 30px 40px 30px;
+    gap: 30px;
+    border: 2px solid;
+}
+
+.author-info {
+    flex: 2;
+    order: 1;
+    text-align: left;
+
+}
+
+.author-info h2 {
+    font-size: 2.5rem;
+    color: var(--text-light);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    border-left: none;
+    padding-left: 0;
+}
+
+.author-info p {
+    color: #ffffff;
+}
+
+.author-photo {
+    flex-shrink: 0;
+    width: 180px;
+    /*to make the photo large  */
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid var(--accent-neon);
+    overflow: hidden;
+    order: 2;
+}
+
+.author-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 50%;
+}
+
+.copyright {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.8rem;
+    color: #f5f3f3;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* New frame */
+/* tablet*/
+@media (max-width: 1100px) {
+    .content-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+        padding: 0 25px;
+    }
+
+    /* Album section adapt still large, grid smaller */
+    .albums-section {
+        grid-template-columns: 1.5fr 1fr;
+        margin: 50px 25px;
+    }
+
+    .featured-album img {
+        height: auto;
+    }
+
+    .album-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .author-card {
+        margin: 0 25px 40px 25px;
+        padding: 30px 25px;
+        gap: 20px;
+    }
+
+    .author-photo {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+/*  TABLET  */
+@media (max-width: 780px) {
+
+    .header {
+        padding: 20px;
+    }
+
+    .header img {
+        width: 120px;
+    }
+
+    .header ul {
+        gap: 20px;
+    }
+
+    .main-article-header h1 {
+        font-size: 4rem;
+    }
+
+    .subtitle {
+        font-size: 1.5rem;
+    }
+
+    .intro-content {
+        padding: 0 20px;
+    }
+
+    .content-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 0 20px;
+    }
+
+    .albums-section {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+        margin: 40px 20px;
+        border: 2px solid var(--accent-neon);
+    }
+
+    .featured-album {
+        border-right: none;
+        border-bottom: 2px solid;
+
+    }
+
+    .featured-album img {
+        max-height: 350px;
+    }
+
+    .album-item {
+        border-right: 1px solid var;
+        border-bottom: 1px solid var;
+    }
+
+    /* apply and adjust borders for the 2x2 grid */
+    .album-item:nth-child {
+        border-right: none;
+    }
+
+    .author-card {
+        flex-direction: column;
+        /*  author photo and text */
+        text-align: center;
+        padding: 30px 20px;
+        margin: 0 20px 40px 20px;
+    }
+
+    /* this is photo in top */
+    .author-photo {
+        order: -1;
+        margin-bottom: 15px;
+        width: 130px;
+        height: 130px;
+    }
+
+    .author-info h2 {
+        font-size: 2rem;
+    }
+}
+
+
+/* Mobile max 600px */
+@media (max-width: 600px) {
+
+    .container {
+        padding-bottom: 20px;
+    }
+
+    .header {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .main-article-header {
+        padding: 15px 15px 5px 15px;
+    }
+
+    .main-article-header h1 {
+        font-size: 3rem;
+    }
+
+    .subtitle {
+        font-size: 1.1rem;
+    }
+
+    .intro-content {
+        padding: 0 15px;
+        font-size: 1rem;
+    }
+
+    .content-grid {
+        padding: 0 15px;
+        gap: 15px;
+    }
+
+    .article-section h2 {
+        font-size: 1.5rem;
+        padding-left: 8px;
+    }
+
+    /* Albums section: still stacked, images get smaller */
+    .albums-section {
+        margin: 30px 15px;
+    }
+
+    .featured-album img {
+        max-height: 250px;
+    }
+
+    .album-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Border for  small mobile */
+    .album-item {
+        border-right: 1px solid var(--border-dim);
+        border-bottom: 1px solid var(--border-dim);
+    }
+
+    .album-item:nth-child(2n) {
+        border-right: none;
+    }
+
+    .album-item:nth-last-child(-n + 2) {
+        border-bottom: none;
+    }
+
+    .author-card {
+        padding: 20px 15px;
+        margin: 0 15px 30px 15px;
+    }
+
+    .author-photo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .author-info h2 {
+        font-size: 1.8rem;
+    }
+
+    .copyright {
+        font-size: 0.65rem;
+    }
+
+}
+
+/* Design for the  small mobile */
+@media (max-width: 420px) {
+    .header img {
+        width: 80px;
+    }
+
+    .main-article-header h1 {
+        font-size: 2.5rem;
+    }
+
+    .subtitle {
+        font-size: 1rem;
+    }
+
+    .albums-section {
+        margin: 20px 10px;
+    }
+
+    .featured-album img {
+        max-height: 180px;
+    }
+
+    .album-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Fixed the albumn section to match it*/
+.albums-section {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    /* Large left, grid right */
+    height: 80vh;
+    /* Same height  the whole section */
+    margin: 60px 0;
+    overflow: hidden;
+}
+
+/* Album left column */
+.featured-album {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* Album in right side  */
+.album-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    width: 100%;
+    height: 100%;
+}
+
+.album-item {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.album-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* size for squares */
+    display: block;
+}
+
+
+/* This si for tablet */
+@media (max-width: 900px) {
+    .albums-section {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+        height: auto;
+    }
+
+    .featured-album img {
+        height: 300px;
+    }
+
+    .album-grid {
+        height: auto;
+    }
+
+}
+
+/* This is for mobile   */
+@media (max-width: 500px) {
+    .album-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+
+    .album-item img {
+        aspect-ratio: 1 / 1;
+    }
+}
